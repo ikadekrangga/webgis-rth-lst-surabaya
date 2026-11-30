@@ -3,24 +3,23 @@
 Web-GIS untuk UAS Sistem Informasi Spasial (Informatika, UPN "Veteran" Jawa Timur).
 Dibangun dengan HTML, CSS, dan JavaScript (Leaflet 1.9.4), tanpa backend.
 
-- **Versi 1 (`index.html`)**: prioritas kebutuhan RTH per kelurahan (skor kepadatan, LST, dan akses RTH).
-- **Versi 2 (`v2.html`)**: hubungan jarak ke RTH, suhu permukaan (LST), dan penduduk, pada level kelurahan dan kecamatan.
+Satu halaman peta (`index.html`) dengan tema jarak ke RTH, suhu permukaan (LST), kepadatan, jumlah penduduk,
+dan indeks prioritas RTH, pada level kelurahan dan kecamatan. Sidebar berisi pengaturan peta dan ringkasan tema aktif.
 
 ## Struktur folder
 
 ```
-├── index.html                      Versi 1: prioritas kebutuhan RTH
-├── analysis.html                   Versi 2: jarak ke RTH, LST, dan penduduk
+├── index.html                      halaman peta
 ├── assets/
 │   ├── css/
 │   │   ├── base.css                token warna, tema, aturan bersama
 │   │   ├── components/rth-panel.css
-│   │   └── pages/                  priority.css, analysis.css
+│   │   └── pages/analysis.css      isi sidebar dan kartu detail
 │   └── js/
 │       ├── config.js               path data, batas kelas, warna
-│       ├── utils/                  format.js (angka), data.js (fetch)
-│       ├── components/             rth-panel.js, rth-icons.js
-│       └── pages/                  priority.js, analysis.js (entry point)
+│       ├── utils/                  format.js (angka), data.js (fetch), color.js (gradien), view.js (padding peta)
+│       ├── components/             rth-panel.js, rth-icons.js, theme-toggle.js
+│       └── pages/analysis.js       entry point halaman peta
 └── data/
     ├── vector/                     GeoJSON kelurahan, kecamatan, RTH
     ├── raster/                     basemap, LST, jarak ke RTH (+ raster-bounds.json)
