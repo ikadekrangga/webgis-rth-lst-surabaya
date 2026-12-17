@@ -49,6 +49,8 @@ const kelasDari = x => (x <= bts[0] ? 0 : x <= bts[1] ? 1 : 2);
 
 // ---------- peta ----------
 const map = L.map('map', { zoomControl: false, zoomSnap: 0.1, minZoom: 10, maxZoom: 17, maxBounds: L.latLngBounds(BOUNDS.basemap).pad(0.3) });
+// Leaflet bisa menulis position:relative inline; posisi peta diatur CSS (fixed di desktop, relative di layar sempit)
+map.getContainer().style.position = '';
 const bukaRTH = initRthPanel(map, KEL);
 map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
 const basemap = L.imageOverlay(PATHS.basemap, BOUNDS.basemap, { attribution: '© OpenStreetMap contributors', opacity: 0.9, className: 'basemap' });

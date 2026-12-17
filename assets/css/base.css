@@ -184,7 +184,10 @@ td:last-child { text-align: right; padding-left: 10px; }
   html, body { height: auto; overflow: auto; }
   body { background: var(--bg); }
   .app { display: flex; flex-direction: column; gap: var(--gap); padding: var(--gap); }
-  .side, .navbar, .detail-card, .legend-float, #map { position: static; width: auto; max-height: none; }
+  .side, .navbar, .detail-card, .legend-float { position: static; width: auto; max-height: none; }
+  /* relative, bukan static: kalau static saat dimuat, Leaflet menulis position:relative inline
+     dan itu menimpa position:fixed ketika layar kemudian dilebarkan */
+  #map { position: relative; inset: auto; }
   .navbar { order: 0; flex-wrap: wrap; }
   .navbar .titles { flex-basis: calc(100% - 50px); }
   .search { order: 2; width: 100%; }
