@@ -1,0 +1,8 @@
+{
+  "name": "webgis-lst-rth-surabaya",
+  "private": true,
+  "description": "Web-GIS kebutuhan RTH Kota Surabaya (HTML/CSS/JS statis, tanpa build).",
+  "scripts": {
+    "dev": "npx --yes serve@14 -l 8010 ."
+  }
+}

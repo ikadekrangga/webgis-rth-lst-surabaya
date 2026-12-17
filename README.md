@@ -30,6 +30,7 @@ dan indeks prioritas RTH, pada level kelurahan dan kecamatan. Sidebar berisi pen
 
 Halaman memuat data dengan `fetch()`, jadi **harus dibuka lewat server lokal**, bukan double-click.
 
+- **npm**: jalankan `npm run dev` di folder ini, lalu buka `http://localhost:8010`. Tidak perlu `npm install`; perintah ini hanya menjalankan server statis (`serve`) dan tidak ada proses build.
 - **VS Code / Antigravity**: pasang ekstensi *Live Server* (atau *Five Server*), klik kanan `index.html` lalu pilih *Open with Live Server*.
 - **Terminal**: jalankan `python -m http.server 8000` di folder ini, lalu buka `http://localhost:8000`.
 
